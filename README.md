@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on: Web development and Blockchain development.<br><br>👯 I’m looking to collaborate on: Projects related to web development and blockchain technology.<br><br>🤝 I’m looking for help with: Enhancing my skills in advanced blockchain programming and web frameworks.<br><br>🌱 I’m currently learning: New blockchain technologies.<br><br>💬 Ask me about: Anything related to my projects.<br><br>⚡ Fun fact: I enjoy and love participating in hackathons.<br><br>
+🔭 I’m currently working on: Machine learning, Web development and Blockchain development.<br><br>👯 Open for project collaboration.<br><br>🤝 I’m looking for help with: enhancing my skills and learning in ml research.<br><br>🌱 I’m currently learning: llm eval.<br><br>💬 Ask me about: Anything related to my projects.<br><br>⚡ Fun fact: I enjoy and love participating in hackathons.<br><br>
 
 
 ## 🌐 Socials:
